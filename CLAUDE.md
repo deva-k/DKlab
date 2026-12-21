@@ -28,7 +28,7 @@ There is no lint or test command in this repo — validation is "does the book b
 
 ## Deployment
 
-`.github/workflows/deploy.yml` builds and deploys automatically to GitHub Pages on every push to `main`. It installs `jupyter-book` via npm (Node 18), runs `jupyter-book build --html`, and publishes `_build/html`. `_build/` is a build artifact directory and should not be hand-edited.
+`.github/workflows/deploy.yml` builds and deploys automatically to GitHub Pages on every push to `main`. It installs `jupyter-book` via npm (Node 22), runs `jupyter-book build --html`, and publishes `_build/html`. `_build/` is a build artifact directory and should not be hand-edited.
 
 ## Site structure and how pages are wired up
 
