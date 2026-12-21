@@ -23,6 +23,9 @@ project:
     - title: Deep Learning
       children:
         - file: notebooks/deep_learning/neural_networks
+    - title: Large Language Models
+      children:
+        - file: notebooks/llms/llms_from_scratch
     - title: PyTorch
       children:
         - file: "notebooks/Pytorch/pytorch.ipynb"
