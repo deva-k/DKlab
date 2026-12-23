@@ -20,6 +20,9 @@ project:
     - title: Foundation
       children:
         - file: notebooks/foundation/linear_algebra
+    - title: Machine Learning
+      children:
+        - file: notebooks/machine_learning/introduction
     - title: Deep Learning
       children:
         - file: notebooks/deep_learning/neural_networks
