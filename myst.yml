@@ -19,8 +19,8 @@ project:
     - file: intro.md
     - title: Foundation
       children:
-        - file: notebooks/foundation/linear_algebra
         - file: notebooks/foundation/math
+        - file: notebooks/foundation/linear_algebra
     - title: Machine Learning
       children:
         - file: notebooks/machine_learning/introduction
